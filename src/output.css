@@ -173,6 +173,9 @@
   .border-collapse {
     border-collapse: collapse;
   }
+  .cursor-grab {
+    cursor: grab;
+  }
   .resize {
     resize: both;
   }
